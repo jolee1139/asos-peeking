@@ -5,4 +5,5 @@ __pycache__/
 data/raw/*
 data/processed/*
 !data/raw/.gitkeep
-!data/processed/.gitkeep.vscode/
+!data/processed/.gitkeep
+.vscode/
